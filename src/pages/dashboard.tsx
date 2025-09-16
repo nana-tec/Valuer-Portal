@@ -13,14 +13,14 @@ const Dashboard = () => {
 
   const cardData = [
     { title: "Policies", number: summary.policies, link: "/products", gradient: "linear-gradient(135deg, #667eea, #764ba2)" },
-    { title: "New Valuation Requests", number: summary.requests, link: "/requests", gradient: "linear-gradient(135deg, #f6d365, #fda085)" },
+    { title: "New Valuation Requests", number: summary.requests, link: "/requests", gradient: "linear-gradient(135deg, #6598f6ff, #fda085)" },
     { title: "Valuations Completed", number: summary.completed, link: "/completed", gradient: "linear-gradient(135deg, #43cea2, #185a9d)" }
   ];
 
   return (
     <div style={{ fontFamily: "Arial, sans-serif",  minHeight: "100vh" }}>
       <main style={{ flex: 1, padding: "30px 40px" }}>
-        <h1 style={{ marginBottom: "30px", fontSize: "28px", color: "#2d3748",textAlign:"center",textDecoration:"Underline"  }}>Welcome Valuer</h1>
+        <h1 style={{ marginBottom: "10px",marginTop: "0px", fontSize: "40px", color: "#07327cff",textAlign:"center",textDecoration:"Underline", fontWeight:"bold"  }}>Welcome Valuer</h1>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "20px", marginBottom: "40px" }}>
           {cardData.map((card, idx) => (
             <Link key={idx} to={card.link} style={{ textDecoration: "none" }}>
